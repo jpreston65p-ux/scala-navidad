@@ -1,12 +1,11 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0a3520">
-<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b1533">
 <title>SCALA ✳ Tarjetas de Navidad animadas para WhatsApp</title>
-<meta name="description" content="Tarjetas de Navidad que se abren como un regalo: elige un diseño, escribe tu dedicatoria y recíbela en video MP4 de 30 segundos con música, lista para WhatsApp. Desde Bs 22.">
+<meta name="description" content="Tarjetas de Navidad que se abren como un regalo: elige un diseño, escribe tu dedicatoria y recíbela en video MP4 de 30 segundos con música, lista para WhatsApp. Desde Bs 15.">
 <!-- Vista previa al compartir el enlace (WhatsApp, Facebook) -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_BO">
@@ -17,15 +16,25 @@
 <!-- DOMINIO:INICIO (lo completa publicar/PREPARAR_PUBLICACION.ps1 cuando tengas tu dominio) -->
 <link rel="canonical" href="https://jpreston65p-ux.github.io/scala-navidad/">
 <meta property="og:url" content="https://jpreston65p-ux.github.io/scala-navidad/">
-<meta property="og:image" content="https://jpreston65p-ux.github.io/scala-navidad/gamer20/miniaturas/navidad_magica.webp">
-<meta name="twitter:image" content="https://jpreston65p-ux.github.io/scala-navidad/gamer20/miniaturas/navidad_magica.webp">
+<meta property="og:image" content="https://jpreston65p-ux.github.io/scala-navidad/assets/img/og-scala-navidad.jpg">
+<meta name="twitter:image" content="https://jpreston65p-ux.github.io/scala-navidad/assets/img/og-scala-navidad.jpg">
 <!-- DOMINIO:FIN -->
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tres tarjetas de Navidad SCALA sobre un cielo de noche con nieve">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
+<script>
+  // Sin parpadeo: la portada se prepara para su entrada animada antes de pintarse
+  (function(d){var r=d.documentElement;r.classList.remove('no-js');r.classList.add('js');
+    if(!matchMedia('(prefers-reduced-motion: reduce)').matches){r.classList.add('intro');setTimeout(function(){r.classList.remove('intro')},3000);}})(document);
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Mountains+of+Christmas:wght@700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800;6..12,900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/inicio/inicio.css?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..900,100,1&family=Nunito:wght@500..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero/magica-base.webp" fetchpriority="high">
+<link rel="stylesheet" href="assets/inicio/inicio.css?v=5">
 </head>
 <body>
 
@@ -47,7 +56,52 @@
   <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4 10 14M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <!-- El asterisco de la marca -->
+  <symbol id="i-scala" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></symbol>
+  <!-- Pino en silueta -->
+  <symbol id="pine" viewBox="0 0 40 70"><path d="M20 0 31 20h-5l9 17h-6l11 21H0l11-21H5l9-17H9Z"/><rect x="17" y="57" width="6" height="12"/></symbol>
+  <!-- Pueblo en silueta con ventanas encendidas -->
+  <symbol id="village" viewBox="0 0 600 150">
+    <g fill="currentColor">
+      <rect x="20" y="95" width="60" height="55"/><path d="M12 97 50 62l38 35Z"/><rect x="66" y="64" width="8" height="20"/>
+      <rect x="92" y="80" width="44" height="70"/><path d="m86 82 28-34 28 34Z"/>
+      <rect x="183" y="16" width="24" height="44"/><path d="m180 18 15-18 15 18Z"/>
+      <rect x="160" y="70" width="70" height="80"/><path d="m154 72 41-34 41 34Z"/>
+      <rect x="246" y="92" width="70" height="58"/><path d="m238 94 43-36 43 36Z"/>
+      <use href="#pine" x="326" y="78" width="30" height="72"/>
+      <rect x="360" y="100" width="54" height="50"/><path d="m352 102 35-32 35 32Z"/>
+      <rect x="430" y="88" width="90" height="62"/><path d="m422 90 53-38 53 38Z"/><rect x="500" y="56" width="9" height="20"/>
+      <use href="#pine" x="520" y="92" width="24" height="58"/>
+      <rect x="546" y="108" width="50" height="42"/><path d="m540 110 31-28 31 28Z"/>
+    </g>
+    <g fill="none" stroke="#e8efff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 97 50 62l38 35M86 82l28-34 28 34M154 72l41-34 41 34M238 94l43-36 43 36M352 102l35-32 35 32M422 90l53-38 53 38M540 110l31-28 31 28"/>
+    </g>
+    <g fill="#ffc44d">
+      <rect x="32" y="108" width="12" height="12" rx="1"/><rect x="56" y="108" width="12" height="12" rx="1"><animate attributeName="opacity" values="1;.35;1" dur="5s" repeatCount="indefinite"/></rect>
+      <rect x="106" y="94" width="16" height="14" rx="1"/><rect x="106" y="120" width="16" height="14" rx="1"/>
+      <rect x="191" y="26" width="8" height="12" rx="1"/><circle cx="195" cy="92" r="9"/><path d="M186 150v-24a9 9 0 0 1 18 0v24Z" fill="#ffb347"/>
+      <rect x="260" y="106" width="14" height="14" rx="1"/><rect x="290" y="106" width="14" height="14" rx="1"><animate attributeName="opacity" values="1;1;.3;1" dur="7s" repeatCount="indefinite"/></rect><rect x="260" y="128" width="14" height="14" rx="1"/>
+      <rect x="380" y="114" width="14" height="14" rx="1"/>
+      <rect x="444" y="104" width="14" height="14" rx="1"/><rect x="468" y="104" width="14" height="14" rx="1"/><rect x="492" y="104" width="14" height="14" rx="1"><animate attributeName="opacity" values=".3;1;1;.3" dur="6s" repeatCount="indefinite"/></rect>
+      <rect x="564" y="120" width="14" height="12" rx="1"/>
+    </g>
+  </symbol>
+  <!-- Reno en silueta (para el trineo) -->
+  <symbol id="deer" viewBox="-6 -14 74 60">
+    <g fill="currentColor"><ellipse cx="30" cy="28" rx="18" ry="8" transform="rotate(-8 30 28)"/><path d="M41 23 49 10l7 3-8 15Z"/><ellipse cx="55" cy="10" rx="6.5" ry="4.2" transform="rotate(-12 55 10)"/><ellipse cx="61" cy="12" rx="4.4" ry="2.8"/><path d="m50 7-4-4 6 2Z"/><ellipse cx="12" cy="23" rx="3.5" ry="2.4"/></g>
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="2" d="M52 6c-1-6-5-10-10-12m4 4-3-6m7 10 4-8m0 0 3-4m-4 9 6-3"/><path stroke-width="3.2" d="m43 31 10 5 5-2m-18 0 9 7h5M17 31l-9 7H2m18-5-8 9H6"/></g>
+  </symbol>
+  <!-- Papá Noel con su trineo, en silueta -->
+  <symbol id="sleighSanta" viewBox="-10 -16 100 60">
+    <g fill="currentColor"><ellipse cx="18" cy="8" rx="11" ry="10"/><ellipse cx="38" cy="14" rx="10" ry="9"/><circle cx="42" cy="2" r="5.4"/><path d="m36 0 11-1-7-10-7 4Z"/><circle cx="32" cy="-6" r="2.4"/><path d="M3 33C1 22 4 15 10 13l12 5h36c8 0 12-6 16-10 6-2 8 4 4 8-6 8-12 17-22 17Z"/></g>
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.6"><path d="M-4 41c-4 0-5-5-3-7M-2 41h72c10 0 14-6 15-11M10 41l2-8m43 8-2-8"/><path stroke-width="3" d="m46 10 12-4"/></g>
+  </symbol>
 </svg>
+
+<a class="skip-link" href="#tarjetas">Saltar a las tarjetas</a>
 
 <!-- Nieve suave de fondo (la dibuja inicio.js) -->
 <canvas class="sky" id="sky" aria-hidden="true"></canvas>
@@ -56,14 +110,14 @@
      CABECERA
      ============================================================ -->
 <div class="notice">
-  <span class="notice-bell" id="noticeBell" aria-hidden="true"></span>
+  <img class="notice-bell" src="assets/img/3d/bell.webp" alt="" width="20" height="20">
   <span id="countdownText">Navidad 2026</span>
-  <span class="notice-extra">· Pide hoy y recíbela por WhatsApp</span>
+  <span class="notice-extra">Pide hoy y recíbela por WhatsApp</span>
 </div>
 
-<header class="header">
+<header class="header" id="header">
   <div class="header-row">
-    <a class="brand" href="#inicio" aria-label="SCALA Navidad, ir al inicio">SCALA<span aria-hidden="true">✳</span></a>
+    <a class="brand" href="#inicio" aria-label="SCALA Navidad, ir al inicio">SCALA<svg class="brand-mark" aria-hidden="true"><use href="#i-scala"/></svg></a>
     <nav class="nav" aria-label="Secciones">
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#tarjetas">Tarjetas</a>
@@ -73,140 +127,173 @@
     <div class="header-actions">
       <a class="btn-whatsapp" href="https://wa.me/59164926872" target="_blank" rel="noopener"><svg class="icon"><use href="#i-chat"/></svg><span>WhatsApp</span></a>
       <button class="btn-cart" id="openCart" type="button" aria-label="Abrir mis regalos"><svg class="icon"><use href="#i-cart"/></svg><span>Mis regalos</span><b id="cartCount">0</b></button>
-      <button class="btn-menu" id="menuToggle" type="button" aria-expanded="false" aria-label="Abrir menú">☰</button>
+      <button class="btn-menu" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Abrir menú"><svg class="icon"><use href="#i-menu"/></svg></button>
     </div>
   </div>
   <nav class="mobile-nav" id="mobileNav" hidden aria-label="Menú">
-    <a href="#como-funciona">✨ Cómo funciona</a>
-    <a href="#tarjetas">🎄 Tarjetas</a>
-    <a href="#pagos">💳 Pagos</a>
-    <a href="#preguntas">❓ Ayuda</a>
-    <a href="estudio/index.html">🖌️ Probar gratis</a>
+    <a href="#como-funciona">Cómo funciona</a>
+    <a href="#tarjetas">Tarjetas</a>
+    <a href="#pagos">Pagos</a>
+    <a href="#preguntas">Ayuda</a>
+    <a href="estudio/index.html">Probar gratis en el estudio</a>
   </nav>
 </header>
-
-<div class="top-deco">
-  <div class="band" aria-hidden="true"></div>
-  <div class="garland" id="garland" aria-hidden="true"><svg id="garlandSvg"></svg></div>
-</div>
-
-<div class="sleigh" id="sleigh" role="img" aria-label="Papá Noel pasando en su trineo"></div>
 
 <main id="inicio">
 
 <!-- ============================================================
-     1. PORTADA
+     1. PORTADA: la noche de cuento (cielo, luna, trineo, regalo)
      ============================================================ -->
-<section class="hero" id="portada">
-  <div class="hero-text" data-reveal>
-    <p class="ribbon">Navidad 2026</p>
-    <h1>Tarjetas de Navidad que se abren <em>como un regalo</em></h1>
-    <p class="hero-lead">Elige un diseño, escribe tu dedicatoria y te la entregamos en <b>video de 30 segundos</b> con música, lista para WhatsApp.</p>
-    <div class="hero-buttons">
-      <a class="btn btn-red btn-lg" href="#tarjetas"><svg class="icon"><use href="#i-gift"/></svg>Elegir mi tarjeta</a>
-      <a class="btn btn-cream btn-lg" href="estudio/index.html"><svg class="icon"><use href="#i-pen"/></svg>Probar gratis</a>
+<div class="scene" id="scene">
+  <div class="scene-sky" aria-hidden="true">
+    <div class="stars"></div>
+    <div class="stars stars-2"></div>
+    <div class="moon" id="moon"></div>
+    <div class="sleigh" id="sleigh" role="img" aria-label="Papá Noel pasando en su trineo">
+      <svg viewBox="0 0 300 70" width="300" height="70"><use href="#deer" x="196" y="0" width="80" height="62"/><use href="#deer" x="120" y="6" width="80" height="62"/><path d="M84 40 128 36m30-2 40-6" stroke="currentColor" stroke-width="1.6" fill="none"/><use href="#sleighSanta" x="0" y="8" width="100" height="60"/></svg>
     </div>
-    <p class="hero-note-line">Tarjetas animadas a <b id="heroPrice">Bs 22</b> · Pago con QR · Entrega por WhatsApp</p>
   </div>
 
-  <div class="hero-gift-area" data-reveal>
-    <div class="hero-gift" id="heroGift">
-      <div class="hero-card">
-        <span class="scala-live-tile"><img class="scala-live-base" src="gamer20/animados/navidad_magica_base.webp" alt="Tarjeta Navidad Mágica: un niño saluda frente a una villa nevada" fetchpriority="high"><img class="scala-live-arm" src="gamer20/animados/navidad_magica_arm.png" style="left:23.29650%;top:38.46685%;width:18.50829%;height:17.12707%;--px:79.443%;--py:96.532%;--a:12deg" alt=""><img class="scala-live-blink" src="gamer20/animados/navidad_magica_blink.png" style="left:41.06814%;top:40.05525%;width:13.99632%;height:6.97514%" alt=""><span class="scala-live-snow"></span></span>
-        <span class="hero-note"><small>Un mensaje para</small><b>ti</b><span>¡Que esta Navidad te llene de alegría!</span></span>
+  <section class="hero" id="portada" aria-labelledby="heroTitle">
+    <div class="hero-text">
+      <h1 id="heroTitle" class="hero-title">Tarjetas de Navidad que se abren como un regalo</h1>
+      <p class="hero-lead">Elige un diseño, escribe tu dedicatoria y te la entregamos en <b>video de 30 segundos</b> con música, lista para WhatsApp.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-red btn-lg" href="#tarjetas"><svg class="icon"><use href="#i-gift"/></svg>Elegir mi tarjeta</a>
+        <a class="btn btn-ghost btn-lg" href="estudio/index.html"><svg class="icon"><use href="#i-pen"/></svg>Probar gratis</a>
       </div>
-      <button class="hero-wrap" id="heroWrap" type="button" aria-label="Abrir el regalo de muestra">
-        <span class="hw-half hw-l"></span><span class="hw-half hw-r"></span>
-        <span class="hw-ribbon hw-v"></span><span class="hw-ribbon hw-h"></span>
-        <span class="hw-bow" id="heroBow"></span>
-        <span class="hw-tag"><small>Para</small><b>ti</b></span>
-        <span class="hw-hint">¡Ábreme!</span>
-      </button>
-      <span class="hero-holly" id="heroHolly" aria-hidden="true"></span>
+      <ul class="hero-chips" aria-label="Lo que incluye">
+        <li><svg class="icon"><use href="#i-music"/></svg>Animadas a <b id="heroPrice">Bs 22</b></li>
+        <li><svg class="icon"><use href="#i-qr"/></svg>Pago con QR</li>
+        <li><svg class="icon"><use href="#i-chat"/></svg>Entrega por WhatsApp</li>
+      </ul>
     </div>
-    <p class="hero-gift-caption" id="heroCaption">👆 Tócalo: así lo recibe quien tú quieras</p>
-    <div class="hero-gift-actions"><button class="link-btn" id="heroRewrap" type="button" hidden>↺ Envolver otra vez</button></div>
-  </div>
-</section>
+
+    <div class="hero-gift-area">
+      <img class="float-3d f-star" src="assets/img/3d/star.webp" alt="" width="96" height="96">
+      <img class="float-3d f-flake" src="assets/img/3d/snowflake.webp" alt="" width="84" height="84">
+      <img class="float-3d f-candy" src="assets/img/3d/candy.webp" alt="" width="88" height="88">
+      <div class="hero-gift" id="heroGift">
+        <div class="hero-card">
+          <span class="scala-live-tile"><img class="scala-live-base" src="assets/img/hero/magica-base.webp" width="720" height="960" alt="Tarjeta Navidad Mágica: un niño saluda frente a una villa nevada" fetchpriority="high"><img class="scala-live-arm" src="assets/img/hero/magica-arm.webp" style="left:23.29650%;top:38.46685%;width:18.50829%;height:17.12707%;--px:79.443%;--py:96.532%;--a:12deg" alt=""><img class="scala-live-blink" src="assets/img/hero/magica-blink.webp" style="left:41.06814%;top:40.05525%;width:13.99632%;height:6.97514%" alt=""><span class="scala-live-snow"></span></span>
+          <span class="hero-note"><small>Un mensaje para</small><b>ti</b><span>¡Que esta Navidad te llene de alegría!</span></span>
+        </div>
+        <button class="hero-wrap" id="heroWrap" type="button" aria-label="Abrir el regalo de muestra">
+          <span class="hw-half hw-l"></span><span class="hw-half hw-r"></span>
+          <span class="hw-ribbon hw-v"></span><span class="hw-ribbon hw-h"></span>
+          <span class="hw-bow"><svg viewBox="0 0 120 84" aria-hidden="true"><defs><linearGradient id="bowGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset=".45" stop-color="#ffc44d"/><stop offset="1" stop-color="#c98a22"/></linearGradient></defs><path d="M54 44 38 80l10-5 7 9 4-40Zm12 0 16 36-10-5-7 9-4-40Z" fill="#d99a2b"/><path d="M60 42C42 10 6 4 6 26c0 22 36 24 54 16Z" fill="url(#bowGold)"/><path d="M60 42c18-32 54-38 54-16 0 22-36 24-54 16Z" fill="url(#bowGold)"/><path d="M56 38C44 22 24 14 16 22m48 16c12-16 32-24 40-16" fill="none" stroke="#b87a1c" stroke-width="3" stroke-linecap="round" opacity=".55"/><ellipse cx="60" cy="41" rx="11" ry="10" fill="#ffd56b"/><ellipse cx="57" cy="37.5" rx="4" ry="3" fill="#fff6d6" opacity=".8"/></svg></span>
+          <span class="hw-tag"><small>Para</small><b>ti</b></span>
+          <span class="hw-hint">¡Ábreme!</span>
+        </button>
+      </div>
+      <p class="hero-gift-caption" id="heroCaption">Tócalo: así lo recibe quien tú quieras</p>
+      <div class="hero-gift-actions"><button class="link-btn" id="heroRewrap" type="button" hidden>Envolver otra vez</button></div>
+    </div>
+  </section>
+
+  <!-- Tarjetas colgadas de un cordel con luces (las genera inicio.js) -->
+  <section class="clothesline" aria-label="Algunas de nuestras tarjetas animadas">
+    <div class="line-viewport">
+      <div class="line-track" id="lineTrack">
+        <svg class="line-cord" id="lineCord" aria-hidden="true"></svg>
+      </div>
+    </div>
+    <p class="line-hint" id="lineHint">Toca una tarjeta para verla en movimiento. Toca un foco y suena «Noche de Paz».</p>
+    <div class="hills" aria-hidden="true">
+      <svg class="hill hill-far" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice"><path d="M0 178c180-50 360-60 540-35s360-25 540-15 280 40 360 30v102H0Z" fill="#1d2b63"/><use href="#village" x="820" y="22" width="420" height="105" color="#111c46"/><use href="#village" x="90" y="88" width="250" height="62" color="#111c46"/></svg>
+      <svg class="hill hill-mid" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMax slice"><path d="M0 120c240-60 480-50 720-15s480-25 720-10v105H0Z" fill="#b9c7ee"/><g fill="#14224d"><use href="#pine" x="70" y="38" width="44" height="78"/><use href="#pine" x="118" y="60" width="30" height="54"/><use href="#pine" x="1180" y="22" width="48" height="84"/><use href="#pine" x="1236" y="44" width="34" height="60"/><use href="#pine" x="1290" y="58" width="26" height="46"/><use href="#pine" x="600" y="62" width="26" height="46"/></g></svg>
+      <svg class="hill hill-near" viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice"><path d="M0 70c200-40 420-30 640-8s460-32 800-12v70H0Z" fill="#f3f6ff"/></svg>
+    </div>
+  </section>
+</div>
 
 <!-- ============================================================
      2. CÓMO FUNCIONA
      ============================================================ -->
-<section class="paper" id="como-funciona">
+<section class="snow" id="como-funciona" aria-labelledby="pasosTitle">
   <div class="wrap">
-    <div class="section-head" data-reveal>
-      <h2>¿Cómo <em>funciona</em>?</h2>
+    <div class="section-head">
+      <h2 id="pasosTitle">¿Cómo funciona?</h2>
       <p>Cuatro pasos. No necesitas instalar nada.</p>
     </div>
-    <ol class="steps">
-      <li data-reveal><span class="step-icon" data-sprite="ornament"></span><span class="step-n">1</span><h3>Elige</h3><p>Una tarjeta animada o una con imagen.</p></li>
-      <li data-reveal><span class="step-icon" data-sprite="envelope"></span><span class="step-n">2</span><h3>Escribe</h3><p>Para quién es, tu mensaje y tu nombre.</p></li>
-      <li data-reveal><span class="step-icon" data-sprite="phone"></span><span class="step-n">3</span><h3>Pide y paga</h3><p>Envía tu pedido por WhatsApp y paga con QR.</p></li>
-      <li data-reveal><span class="step-icon" data-sprite="gift"></span><span class="step-n">4</span><h3>Recibe</h3><p>Te enviamos tu tarjeta lista para compartir.</p></li>
-    </ol>
+    <div class="steps-wrap">
+      <svg class="steps-trail" id="stepsTrail" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
+        <defs><mask id="trailMask" maskUnits="userSpaceOnUse"><path id="trailReveal" d="M40 70C180 10 300 110 420 60s260-50 380 0 160 30 180 10" fill="none" stroke="#fff" stroke-width="14" pathLength="1"/></mask></defs>
+        <path d="M40 70C180 10 300 110 420 60s260-50 380 0 160 30 180 10" fill="none" stroke="#b9c7ee" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round" mask="url(#trailMask)"/>
+      </svg>
+      <ol class="steps">
+        <li><span class="step-icon"><img src="assets/img/3d/framed.webp" alt="" width="96" height="96" loading="lazy"></span><span class="step-n">1</span><h3>Elige</h3><p>Una tarjeta animada o una con imagen.</p></li>
+        <li><span class="step-icon"><img src="assets/img/3d/letter.webp" alt="" width="96" height="96" loading="lazy"></span><span class="step-n">2</span><h3>Escribe</h3><p>Para quién es, tu mensaje y tu nombre.</p></li>
+        <li><span class="step-icon"><img src="assets/img/3d/phone.webp" alt="" width="96" height="96" loading="lazy"></span><span class="step-n">3</span><h3>Pide y paga</h3><p>Envía tu pedido por WhatsApp y paga con QR.</p></li>
+        <li><span class="step-icon"><img src="assets/img/3d/gift.webp" alt="" width="96" height="96" loading="lazy"></span><span class="step-n">4</span><h3>Recibe</h3><p>Te enviamos tu tarjeta lista para compartir.</p></li>
+      </ol>
+    </div>
   </div>
 </section>
 
 <!-- ============================================================
      3. ELIGE TU TARJETA (dos pestañas: animadas y con imagen)
      ============================================================ -->
-<section class="section" id="tarjetas">
-  <div class="section-head" data-reveal>
-    <h2>Elige tu <em>tarjeta</em></h2>
-    <p>Toca una tarjeta para verla, escribir tu dedicatoria y añadirla a tus regalos.</p>
-  </div>
-
-  <div class="tabs" role="tablist" aria-label="Tipo de tarjeta">
-    <button type="button" class="tab is-active" role="tab" id="tabAnimadas" aria-selected="true" aria-controls="panelAnimadas" data-tab="panelAnimadas">
-      <strong>✨ Animadas</strong><small>20 videos · <span id="livePrice">Bs 22</span></small>
-    </button>
-    <button type="button" class="tab" role="tab" id="tabImagen" aria-selected="false" aria-controls="tienda" data-tab="tienda">
-      <strong>🖼️ Con imagen</strong><small>155 diseños · desde <span id="minPrice">Bs 15</span></small>
-    </button>
-  </div>
-
-  <!-- Pestaña 1: las 20 tarjetas animadas (las genera inicio.js) -->
-  <div class="tab-panel" id="panelAnimadas" role="tabpanel" aria-labelledby="tabAnimadas">
-    <div class="cards" id="cardsGrid"></div>
-    <div class="more"><button type="button" class="btn btn-cream" id="cardsMore" aria-expanded="false">Ver las 20 tarjetas ↓</button></div>
-  </div>
-
-  <!-- Pestaña 2: catálogo con imagen, por ocasión (lo llena app.js) -->
-  <div class="tab-panel catalog" id="tienda" role="tabpanel" aria-labelledby="tabImagen" hidden>
-    <div class="catalog-tools">
-      <div class="filter-tabs" id="filterTabs" role="group" aria-label="Filtrar por ocasión"></div>
-      <div class="catalog-search">
-        <label class="search-box"><svg class="icon"><use href="#i-search"/></svg><input id="searchInput" type="search" placeholder="Busca: mamá, Jesús, 2027…" aria-label="Buscar tarjeta"></label>
-        <select id="sortSelect" aria-label="Ordenar">
-          <option value="destacadas">Destacadas</option>
-          <option value="menor">Precio: menor a mayor</option>
-          <option value="mayor">Precio: mayor a menor</option>
-          <option value="nombre">Nombre A–Z</option>
-        </select>
-        <span class="catalog-count" id="catalogCount">Cargando…</span>
-      </div>
+<section class="night" id="tarjetas" aria-labelledby="tarjetasTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="tarjetasTitle">Elige tu tarjeta</h2>
+      <p>Toca una tarjeta para verla, escribir tu dedicatoria y añadirla a tus regalos.</p>
     </div>
-    <div class="product-grid" id="productGrid" aria-live="polite"></div>
-    <div class="more"><button type="button" class="btn btn-cream" id="moreBtn" hidden>Ver más tarjetas ↓</button></div>
-    <p class="no-products" id="emptyProducts" hidden>No encontramos tarjetas con esa búsqueda. Prueba con otra palabra u ocasión.</p>
+
+    <div class="tabs" role="tablist" aria-label="Tipo de tarjeta">
+      <button type="button" class="tab is-active" role="tab" id="tabAnimadas" aria-selected="true" aria-controls="panelAnimadas" data-tab="panelAnimadas">
+        <img src="assets/img/3d/sparkles.webp" alt="" width="40" height="40"><span><strong>Animadas</strong><small>20 videos con música · <span id="livePrice">Bs 22</span></small></span>
+      </button>
+      <button type="button" class="tab" role="tab" id="tabImagen" aria-selected="false" aria-controls="tienda" data-tab="tienda" tabindex="-1">
+        <img src="assets/img/3d/framed.webp" alt="" width="40" height="40"><span><strong>Con imagen</strong><small><span id="catalogTotal">155</span> diseños · desde <span id="minPrice">Bs 15</span></small></span>
+      </button>
+    </div>
+
+    <!-- Pestaña 1: las 20 tarjetas animadas (las genera inicio.js) -->
+    <div class="tab-panel" id="panelAnimadas" role="tabpanel" aria-labelledby="tabAnimadas">
+      <div class="cards" id="cardsGrid"></div>
+      <div class="more"><button type="button" class="btn btn-ghost" id="cardsMore" aria-expanded="false" aria-controls="cardsGrid">Ver las 20 tarjetas</button></div>
+    </div>
+
+    <!-- Pestaña 2: catálogo con imagen, por ocasión (lo llena app.js) -->
+    <div class="tab-panel catalog" id="tienda" role="tabpanel" aria-labelledby="tabImagen" hidden>
+      <div class="catalog-tools">
+        <div class="filter-tabs" id="filterTabs" role="group" aria-label="Filtrar por ocasión"></div>
+        <div class="catalog-search">
+          <label class="search-box"><svg class="icon"><use href="#i-search"/></svg><input id="searchInput" type="search" placeholder="Busca: mamá, Jesús, 2027…" aria-label="Buscar tarjeta"></label>
+          <select id="sortSelect" aria-label="Ordenar">
+            <option value="destacadas">Destacadas</option>
+            <option value="menor">Precio: menor a mayor</option>
+            <option value="mayor">Precio: mayor a menor</option>
+            <option value="nombre">Nombre A–Z</option>
+          </select>
+          <span class="catalog-count" id="catalogCount" aria-live="polite">Cargando…</span>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="more"><button type="button" class="btn btn-ghost" id="moreBtn" hidden>Ver más tarjetas</button></div>
+      <p class="no-products" id="emptyProducts" hidden>No encontramos tarjetas con esa búsqueda. Prueba con otra palabra u ocasión.</p>
+    </div>
   </div>
 </section>
 
 <!-- ============================================================
      4. PAGOS
      ============================================================ -->
-<section class="paper" id="pagos">
+<section class="snow" id="pagos" aria-labelledby="pagosTitle">
   <div class="wrap pay">
-    <div class="pay-intro" data-reveal>
-      <h2>Paga como <em>prefieras</em></h2>
+    <div class="pay-intro">
+      <img class="pay-art" src="assets/img/3d/phone.webp" alt="" width="120" height="120" loading="lazy">
+      <h2 id="pagosTitle">Paga como prefieras</h2>
       <p>Toca un medio para ver su código QR. Después de pagar, envíanos el comprobante y tu código de pedido por WhatsApp.</p>
-      <p class="pay-safe"><svg class="icon"><use href="#i-lock"/></svg>Revisamos cada pago a mano. Nunca te pediremos contraseñas ni códigos de tu banco.</p>
+      <p class="pay-safe"><img src="assets/img/3d/locked.webp" alt="" width="40" height="40" loading="lazy"><span>Revisamos cada pago a mano. Nunca te pediremos contraseñas ni códigos de tu banco.</span></p>
     </div>
-    <div class="pay-list" data-reveal>
-      <button type="button" class="payline" data-pay="yape"><span class="pay-icon" style="--c:#6c1c8f">Y</span><span><strong>Yape</strong><small>Ver código QR</small></span><b>→</b></button>
-      <button type="button" class="payline" data-pay="union"><span class="pay-icon" style="--c:#0b5aa8">U</span><span><strong>Banco Unión</strong><small>Ver código QR</small></span><b>→</b></button>
-      <button type="button" class="payline" data-pay="takenos"><span class="pay-icon" style="--c:#13917a">T</span><span><strong>Takenos</strong><small>QR con monto abierto</small></span><b>→</b></button>
-      <a class="payline" href="https://app.joinpana.com/payments/p2p/0xrjmihj" target="_blank" rel="noopener"><span class="pay-icon" style="--c:#e2563a">P</span><span><strong>Pana</strong><small>Pagar con enlace</small></span><b>↗</b></a>
+    <div class="pay-list">
+      <button type="button" class="payline" data-pay="yape"><span class="pay-icon" style="--c:#6c1c8f">Y</span><span><strong>Yape</strong><small>Ver código QR</small></span><svg class="icon"><use href="#i-arrow"/></svg></button>
+      <button type="button" class="payline" data-pay="union"><span class="pay-icon" style="--c:#0b5aa8">U</span><span><strong>Banco Unión</strong><small>Ver código QR</small></span><svg class="icon"><use href="#i-arrow"/></svg></button>
+      <button type="button" class="payline" data-pay="takenos"><span class="pay-icon" style="--c:#13917a">T</span><span><strong>Takenos</strong><small>QR con monto abierto</small></span><svg class="icon"><use href="#i-arrow"/></svg></button>
+      <a class="payline" href="https://app.joinpana.com/payments/p2p/0xrjmihj" target="_blank" rel="noopener"><span class="pay-icon" style="--c:#e2563a">P</span><span><strong>Pana</strong><small>Pagar con enlace</small></span><svg class="icon"><use href="#i-ext"/></svg></a>
     </div>
   </div>
 </section>
@@ -214,49 +301,53 @@
 <!-- ============================================================
      5. PREGUNTAS FRECUENTES
      ============================================================ -->
-<section class="section faq" id="preguntas">
-  <div class="section-head" data-reveal>
-    <h2>Preguntas <em>frecuentes</em></h2>
-  </div>
-  <div class="faq-list" data-reveal>
-    <details open><summary>¿Cómo recibo mi tarjeta?</summary><p>Cuando confirmamos tu pago, preparamos la tarjeta con tu dedicatoria y te la enviamos por WhatsApp, con un enlace privado para descargarla.</p></details>
-    <details><summary>¿Qué diferencia hay entre animada y con imagen?</summary><p>La <b>animada</b> es un video de 30 segundos: cae la nieve, el personaje saluda y suena «Noche de Paz». La <b>con imagen</b> es una tarjeta fija con tu dedicatoria, ideal para compartir rápido.</p></details>
-    <details><summary>¿Puedo ver cómo queda antes de pedir?</summary><p>Sí. Al tocar una tarjeta animada escribes tu mensaje y lo ves en vivo. También puedes probar gratis en el <a href="estudio/index.html">estudio</a>.</p></details>
-    <details><summary>¿Cuánto tarda la entrega?</summary><p>La preparamos en cuanto confirmamos tu pago. Si tienes una fecha especial, avísanos por WhatsApp y la tenemos lista a tiempo.</p></details>
-    <details><summary>¿Hacen tarjetas para empresas?</summary><p>Sí, con el nombre de tu empresa y para todo tu equipo o clientes. <a href="https://wa.me/59164926872?text=Hola%20SCALA%2C%20quiero%20tarjetas%20de%20Navidad%20para%20mi%20empresa" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>.</p></details>
+<section class="night faq" id="preguntas" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="faqTitle">Preguntas frecuentes</h2>
+    </div>
+    <div class="faq-list">
+      <details open><summary>¿Cómo recibo mi tarjeta?</summary><p>Cuando confirmamos tu pago, preparamos la tarjeta con tu dedicatoria y te la enviamos por WhatsApp, con un enlace privado para descargarla.</p></details>
+      <details><summary>¿Qué diferencia hay entre animada y con imagen?</summary><p>La <b>animada</b> es un video de 30 segundos: cae la nieve, el personaje saluda y suena «Noche de Paz». La <b>con imagen</b> es una tarjeta fija con tu dedicatoria, ideal para compartir rápido.</p></details>
+      <details><summary>¿Puedo ver cómo queda antes de pedir?</summary><p>Sí. Al tocar una tarjeta animada escribes tu mensaje y lo ves en vivo. También puedes probar gratis en el <a href="estudio/index.html">estudio</a>.</p></details>
+      <details><summary>¿Cuánto tarda la entrega?</summary><p>La preparamos en cuanto confirmamos tu pago. Si tienes una fecha especial, avísanos por WhatsApp y la tenemos lista a tiempo.</p></details>
+      <details><summary>¿Hacen tarjetas para empresas?</summary><p>Sí, con el nombre de tu empresa y para todo tu equipo o clientes. <a href="https://wa.me/59164926872?text=Hola%20SCALA%2C%20quiero%20tarjetas%20de%20Navidad%20para%20mi%20empresa" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>.</p></details>
+    </div>
   </div>
 </section>
 
 </main>
 
 <!-- ============================================================
-     PIE DE PÁGINA
+     PIE DE PÁGINA: el pueblo nevado
      ============================================================ -->
 <footer class="footer">
-  <svg class="drift" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V44c90-26 180-12 290-20 120-9 190 22 330 14 130-8 200-30 330-22 140 8 210 26 330 14 70-7 120-16 160-14v54Z" fill="#f7fafc"/><path d="M0 52c120-14 230 4 360-6 140-10 240 18 380 10 150-9 260-22 400-12 120 8 220 12 300 4" fill="none" stroke="#dbe4ee" stroke-width="2"/></svg>
-  <div class="px-scene" id="pxScene" role="img" aria-label="Árbol de Navidad con regalos"></div>
-  <div class="px-pines" id="pxPines" aria-hidden="true"></div>
-  <div class="px-snowman" id="pxSnowman" aria-hidden="true"></div>
-  <div class="footer-grid">
-    <div>
-      <p class="footer-brand">SCALA <span>✳</span></p>
-      <p>Tarjetas digitales con alma navideña, hechas en Bolivia para emocionar.</p>
-    </div>
-    <nav aria-label="Enlaces">
-      <a href="#tarjetas">Tarjetas</a>
-      <a href="#pagos">Pagos</a>
-      <a href="estudio/index.html">Probar gratis</a>
-      <a href="politicas.html">Términos y privacidad</a>
-      <a href="admin.html" data-local-only hidden>Panel del vendedor</a>
-    </nav>
-    <div class="footer-contact">
-      <strong>Pedidos y consultas</strong>
-      <a href="https://wa.me/59164926872" target="_blank" rel="noopener">WhatsApp +591 64926872</a>
-      <a href="mailto:scala.busines777@gmail.com">scala.busines777@gmail.com</a>
-    </div>
+  <div class="footer-town" aria-hidden="true">
+    <svg class="town" viewBox="0 0 1440 170" preserveAspectRatio="xMidYMax slice"><use href="#village" x="200" y="20" width="600" height="150" color="#0f1940"/><use href="#village" x="860" y="60" width="440" height="110" color="#0f1940"/><g fill="#0f1940"><use href="#pine" x="120" y="96" width="40" height="74"/><use href="#pine" x="1320" y="90" width="44" height="80"/></g></svg>
+    <img class="town-snowman" src="assets/img/3d/snowman2.webp" alt="" width="256" height="256" loading="lazy">
+    <img class="town-tree" src="assets/img/3d/tree.webp" alt="" width="256" height="256" loading="lazy">
   </div>
-  <p class="footer-copy">© 2026 SCALA Navidad · Bolivia · ¡Feliz Navidad y próspero 2027!</p>
-  <div class="band band-small" aria-hidden="true"></div>
+  <div class="footer-body">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">SCALA<svg class="brand-mark" aria-hidden="true"><use href="#i-scala"/></svg></p>
+        <p>Tarjetas digitales con alma navideña, hechas en Bolivia para emocionar.</p>
+      </div>
+      <nav aria-label="Enlaces">
+        <a href="#tarjetas">Tarjetas</a>
+        <a href="#pagos">Pagos</a>
+        <a href="estudio/index.html">Probar gratis</a>
+        <a href="politicas.html">Términos y privacidad</a>
+        <a href="admin.html" data-local-only hidden>Panel del vendedor</a>
+      </nav>
+      <div class="footer-contact">
+        <strong>Pedidos y consultas</strong>
+        <a href="https://wa.me/59164926872" target="_blank" rel="noopener">WhatsApp +591 64926872</a>
+        <a href="mailto:scala.busines777@gmail.com">scala.busines777@gmail.com</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 SCALA Navidad, Bolivia. ¡Feliz Navidad y próspero <span id="nextYear">2027</span>!</p>
+  </div>
 </footer>
 
 <!-- Botón flotante de WhatsApp y barra para celulares -->
@@ -268,21 +359,21 @@
 <!-- ============================================================
      VENTANAS (las abre app.js)
      ============================================================ -->
-<div class="scala-studio-overlay" id="scalaStudioOverlay" hidden aria-label="Estudio de tarjetas SCALA">
+<div class="scala-studio-overlay" id="scalaStudioOverlay" hidden role="dialog" aria-modal="true" aria-label="Estudio de tarjetas SCALA" data-lenis-prevent>
   <div class="scala-studio-top">
     <span>SCALA ✳ Estudio</span>
-    <button type="button" id="scalaStudioSave">✓ Usar esta dedicatoria</button>
-    <button type="button" id="scalaStudioClose" aria-label="Cerrar estudio">✕ Volver</button>
+    <button type="button" id="scalaStudioSave">Usar esta dedicatoria</button>
+    <button type="button" id="scalaStudioClose" aria-label="Cerrar estudio">Volver</button>
   </div>
   <iframe id="scalaStudioFrame" title="Estudio de tarjetas de Navidad" allow="autoplay" src="about:blank"></iframe>
 </div>
 
-<div class="overlay" id="productOverlay" hidden>
+<div class="overlay" id="productOverlay" hidden data-lenis-prevent>
   <div class="modal product-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <button type="button" class="modal-close" id="closeProduct" aria-label="Cerrar"><svg class="icon"><use href="#i-close"/></svg></button>
     <div class="modal-media"><div class="modal-art-frame" id="modalArt"></div></div>
     <div class="modal-info">
-      <span class="kicker" id="modalCategory">COLECCIÓN</span>
+      <span class="kicker" id="modalCategory">Colección</span>
       <h2 id="modalTitle"></h2>
       <p id="modalDesc"></p>
       <strong class="modal-price" id="modalPrice"></strong>
@@ -294,14 +385,14 @@
       </div>
       <label for="dedication"><i>2</i> Tu mensaje</label>
       <textarea id="dedication" maxlength="125" rows="3" placeholder="Escribe unas palabras especiales…"></textarea>
-      <a class="scala-full-editor" id="fullEditorLink" href="#">🖌️ Ver en grande en el estudio</a>
+      <a class="scala-full-editor" id="fullEditorLink" href="#">Ver en grande en el estudio</a>
       <button type="button" class="btn btn-red modal-buy" id="addToCart"><svg class="icon"><use href="#i-bag"/></svg>Añadir a mis regalos</button>
       <p class="input-help">Preparamos tu tarjeta final con este texto cuando confirmemos el pago.</p>
     </div>
   </div>
 </div>
 
-<div class="overlay cart-overlay" id="cartOverlay" hidden>
+<div class="overlay cart-overlay" id="cartOverlay" hidden data-lenis-prevent>
   <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
     <div class="drawer-head">
       <h2 id="cartTitle">Mis regalos <span id="drawerCount">(0)</span></h2>
@@ -313,7 +404,7 @@
       <label for="buyerName">Tu nombre</label>
       <input id="buyerName" maxlength="80" autocomplete="name" placeholder="Nombre completo">
       <label for="buyerContact">Tu WhatsApp</label>
-      <input id="buyerContact" maxlength="40" autocomplete="tel" placeholder="Ej.: 5917XXXXXXX">
+      <input id="buyerContact" maxlength="40" autocomplete="tel" inputmode="tel" placeholder="Ej.: 5917XXXXXXX">
       <button type="button" class="btn btn-red" id="submitOrder">Hacer mi pedido <svg class="icon"><use href="#i-arrow"/></svg></button>
       <p class="cart-warning" id="checkoutNotice">Te daremos un código de pedido. Paga con el medio que prefieras y escríbenos por WhatsApp.</p>
       <button type="button" class="text-button" id="copyCart">Copiar el detalle del pedido</button>
@@ -321,22 +412,22 @@
   </div>
 </div>
 
-<div class="overlay" id="orderOverlay" hidden>
+<div class="overlay" id="orderOverlay" hidden data-lenis-prevent>
   <div class="modal order-modal" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
     <button type="button" class="modal-close" id="closeOrder" aria-label="Cerrar"><svg class="icon"><use href="#i-close"/></svg></button>
-    <div class="order-icon"><svg class="icon"><use href="#i-gift"/></svg></div>
+    <img class="order-art" src="assets/img/3d/popper.webp" alt="" width="96" height="96" loading="lazy">
     <span class="kicker">Pedido registrado</span>
     <h2 id="orderTitle">¡Tu regalo está en camino!</h2>
     <p id="orderInfo"></p>
     <div class="order-actions">
-      <button type="button" class="btn btn-cream" id="copyOrderRef">Copiar código</button>
+      <button type="button" class="btn btn-ghost-dark" id="copyOrderRef">Copiar código</button>
       <a class="btn btn-green" id="orderWhatsapp" href="#" target="_blank" rel="noopener" hidden>Enviar por WhatsApp</a>
     </div>
     <small>Este código no confirma el pago. Cuando lo verifiquemos te enviaremos tu tarjeta.</small>
   </div>
 </div>
 
-<div class="overlay" id="paymentOverlay" hidden>
+<div class="overlay" id="paymentOverlay" hidden data-lenis-prevent>
   <div class="modal payment-modal" role="dialog" aria-modal="true" aria-labelledby="paymentTitle">
     <button type="button" class="modal-close" id="closePayment" aria-label="Cerrar"><svg class="icon"><use href="#i-close"/></svg></button>
     <div class="payment-copy">
@@ -345,16 +436,22 @@
       <p id="paymentText"></p>
     </div>
     <div class="payment-media">
-      <img id="paymentImage" src="" alt="QR de pago">
-      <a class="btn btn-cream" id="paymentLink" href="#" target="_blank" rel="noopener" hidden>Abrir enlace</a>
+      <img id="paymentImage" src="data:," alt="QR de pago">
+      <a class="btn btn-ghost" id="paymentLink" href="#" target="_blank" rel="noopener" hidden>Abrir enlace</a>
     </div>
   </div>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<!-- Librerías libres de nivel profesional (copias locales, sin depender de otros servidores):
+     GSAP + ScrollTrigger (gsap.com, licencia estándar sin costo), Lenis (MIT), canvas-confetti (ISC) -->
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script defer src="assets/vendor/lenis.min.js"></script>
+<script defer src="assets/vendor/confetti.browser.min.js"></script>
 <script defer src="catalogo-base.js"></script>
-<script defer src="app.js?v=4"></script>
-<script defer src="assets/inicio/inicio.js?v=4"></script>
+<script defer src="app.js?v=5"></script>
+<script defer src="assets/inicio/inicio.js?v=5"></script>
 </body>
 </html>

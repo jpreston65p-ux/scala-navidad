@@ -5,8 +5,8 @@
   "lang": "es",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#0f4a2c",
-  "theme_color": "#0a3520",
+  "background_color": "#0b1533",
+  "theme_color": "#0b1533",
   "icons": [
     { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
   ]
